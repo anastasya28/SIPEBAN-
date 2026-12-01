@@ -1,0 +1,39 @@
+.dashboard-page .kpi-model-note {
+  font-size: 12.5px;
+  color: var(--ink-500);
+  margin: -8px 0 12px;
+}
+
+.dashboard-page .dl-model-comparison .badge-best {
+  background: var(--success-100);
+  color: var(--success-600);
+  white-space: nowrap;
+}
+
+.dashboard-page .dl-model-comparison .row-best {
+  background: var(--success-100);
+}
+
+.dashboard-page .dl-model-comparison .row-best td {
+  font-weight: 600;
+  color: var(--ink-900);
+}
+
+.dashboard-page .dl-model-comparison .chip-best {
+  margin-left: 8px;
+  background: var(--success-600);
+  color: #05202e;
+  border: none;
+  font-size: 10.5px;
+  padding: 2px 8px;
+}
+
+.dashboard-page .dl-model-status {
+  color: var(--ink-500);
+  font-size: 13px;
+  margin: 12px 0 0;
+}
+
+.dashboard-page .dl-model-status a {
+  color: var(--pln-blue-300);
+}

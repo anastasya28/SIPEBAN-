@@ -1,0 +1,9 @@
+.quick-page .meter-big { display: flex; flex-direction: column; justify-content: center; min-height: 100%; }
+
+.quick-page .meter-placeholder {
+  display: flex; align-items: center; justify-content: center;
+  color: var(--ink-500); font-size: 13.5px; text-align: center;
+  border: 1.5px dashed var(--border);
+}
+
+.quick-page .hint-text { margin-top: 12px; font-size: 13px; color: var(--ink-500); }

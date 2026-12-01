@@ -1,0 +1,24 @@
+fastapi
+uvicorn[standard]
+pydantic
+pandas
+numpy
+openpyxl
+xgboost
+scikit-learn
+joblib
+holidays
+requests
+python-multipart
+apscheduler
+scipy
+# AutoGluon (BARU, ADITIF) -- model pembanding/ensemble untuk coba naikkan akurasi
+# prediksi beban listrik. AutoTrain otomatis melatih & menstack banyak model
+# (LightGBM, CatBoost, Random Forest, Extra Trees, Neural Net, dst) lalu dibandingkan
+# head-to-head dengan XGBoost produksi (lihat app/pipeline/autogluon_model.py).
+autogluon.tabular[all]
+
+# AutoGluon TimeSeries (BARU) -- 7 model deep learning untuk forecast utama:
+# DeepAR, DLinear, PatchTST, SimpleFeedForward, TemporalFusionTransformer, TiDE, WaveNet.
+# Membutuhkan PyTorch (ikut terpasang). Disarankan GPU; CPU bisa tapi lambat.
+autogluon.timeseries>=1.2

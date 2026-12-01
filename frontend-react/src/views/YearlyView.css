@@ -1,0 +1,148 @@
+.yearly-page {
+  display: grid;
+  gap: 16px;
+}
+
+.yearly-page .yearly-main-table,
+.yearly-page .chart-card {
+  overflow: hidden;
+  border-radius: 12px;
+}
+
+.yearly-page .table-wrap {
+  overflow: hidden;
+}
+
+.yearly-page .yearly-table {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+  font-variant-numeric: tabular-nums;
+}
+
+.yearly-page .yearly-table thead th {
+  padding: 12px 14px;
+  text-align: left;
+  color: var(--ink-500);
+  font-size: 10.5px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  border-bottom: 1px solid var(--border-strong);
+  background: rgba(255,255,255,0.015);
+}
+
+.yearly-page .yearly-table tbody tr {
+  height: 58px;
+}
+
+.yearly-page .yearly-table tbody tr.is-forecast {
+  background: rgba(255, 196, 45, 0.04);
+}
+
+.yearly-page .yearly-table tbody td {
+  padding: 10px 14px;
+  border-bottom: 1px solid var(--border);
+  color: var(--ink-700);
+  font-size: 15px;
+  vertical-align: middle;
+  text-align: left;
+}
+
+.yearly-page .yearly-table tbody td:nth-child(3),
+.yearly-page .yearly-table tbody td:nth-child(4),
+.yearly-page .yearly-table tbody td:nth-child(5) { text-align: right; }
+
+.yearly-page .chart-card {
+  padding: 10px 14px 12px;
+}
+
+.yearly-page .chart-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 8px;
+  padding: 2px 4px 0;
+}
+
+.yearly-page .chart-tabs {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.yearly-page .tab-btn {
+  text-decoration: none;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: rgba(255,255,255,0.02);
+  color: var(--ink-500);
+  font-size: 11px;
+  padding: 6px 10px;
+  line-height: 1.2;
+}
+
+.yearly-page .tab-btn.active {
+  background: rgba(56,189,248,0.12);
+  border-color: rgba(56,189,248,0.28);
+  color: var(--pln-blue-300);
+}
+
+.yearly-page .chart-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 11px;
+  color: var(--ink-500);
+}
+
+.yearly-page .mini-label {
+  font-family: var(--font-mono);
+}
+
+.yearly-page .chart-wrap {
+  height: 220px;
+  width: 100%;
+}
+
+.yearly-page .growth-cell {
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  text-align: right !important;
+  color: #4ade80;
+}
+
+.yearly-page .growth-cell.down {
+  color: #f87171;
+}
+
+.yearly-page .growth-cell.neutral {
+  color: #8b93a7;
+}
+
+.yearly-page .status-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 90px;
+  height: 30px;
+  padding: 0 10px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1;
+  border: 1px solid transparent;
+}
+
+.yearly-page .status-pill.actual {
+  background: rgba(56, 189, 248, 0.12);
+  border-color: rgba(56, 189, 248, 0.24);
+  color: var(--pln-blue-300);
+}
+
+.yearly-page .status-pill.forecast {
+  background: rgba(255, 196, 45, 0.12);
+  border-color: rgba(255, 196, 45, 0.28);
+  color: var(--warn-600);
+}

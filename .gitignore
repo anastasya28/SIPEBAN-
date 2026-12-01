@@ -1,0 +1,22 @@
+# Python environments and generated files
+.venv*/
+__pycache__/
+*.py[cod]
+
+# Node.js dependencies and build output
+node_modules/
+dist/
+
+# Local environment variables
+.env
+.env.*
+!.env.example
+
+# Private datasets, reference forecasts, uploads, model artifacts, and outputs
+backend_clean/app/data/
+backend_clean/storage/
+
+# Machine-specific VS Code task and internal forecast notes
+.vscode/tasks.json
+backend_clean/EXCEL_FORECAST_2026.md
+backend_clean/README_MODEL_EXCEL_2026.md

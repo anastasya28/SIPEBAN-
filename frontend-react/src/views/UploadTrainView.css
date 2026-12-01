@@ -1,0 +1,80 @@
+.train-page .dropzone {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  text-align: center;
+  padding: 30px 16px;
+  border: 1.5px dashed var(--pln-blue-300);
+  border-radius: var(--radius-md);
+  background: var(--pln-blue-50);
+  cursor: pointer;
+  transition: border-color 0.15s ease, background 0.15s ease;
+}
+
+.train-page .dropzone p { margin: 0; font-size: 13.5px; color: var(--ink-700); }
+
+.train-page .dropzone.is-dragover { border-color: var(--pln-blue-600); background: var(--pln-blue-100); }
+
+.train-page .file-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 12px;
+  font-size: 13px;
+  color: var(--ink-700);
+  padding: 8px 10px;
+  background: var(--surface-sunken);
+  border-radius: 8px;
+}
+
+.train-page .upload-result { margin-top: 16px; }
+
+.train-page .upload-result dl { display: grid; grid-template-columns: auto 1fr; gap: 4px 12px; margin: 10px 0 0; font-size: 12.5px; }
+
+.train-page .upload-result dt { color: var(--ink-500); }
+
+.train-page .upload-result dd { margin: 0; color: var(--ink-900); font-weight: 600; }
+
+.train-page .error-text { color: var(--danger-600); font-size: 13px; margin-top: 10px; }
+
+.train-page .progress-meta { display: flex; justify-content: space-between; font-size: 12px; color: var(--ink-500); margin-top: 6px; font-family: var(--font-mono); }
+
+.train-page .log-box {
+  margin-top: 14px;
+  max-height: 220px;
+  overflow-y: auto;
+  background: var(--pln-blue-900);
+  color: #a5e4ff;
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  line-height: 1.6;
+  padding: 12px 14px;
+  border-radius: 10px;
+}
+
+.train-page .log-line + .log-line { border-top: 1px dashed rgba(255,255,255,0.06); padding-top: 2px; }
+
+.train-page .success-cta {
+  margin-top: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  background: var(--success-100);
+  color: var(--success-600);
+  padding: 12px 14px;
+  border-radius: 10px;
+  font-size: 13.5px;
+}
+
+.train-page .success-cta p { margin: 0; }
+
+.train-page .autogluon-note {
+  margin-top: 14px;
+  font-size: 13px;
+  color: var(--warn-600);
+  background: var(--pln-yellow-100);
+  padding: 10px 12px;
+  border-radius: 8px;
+}

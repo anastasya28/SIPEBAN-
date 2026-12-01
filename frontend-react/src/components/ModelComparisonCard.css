@@ -1,0 +1,23 @@
+.cmp-card .badge-best { background: var(--success-100); color: var(--success-600); }
+
+.cmp-card .badge-best .badge-dot { background: var(--success-600); }
+
+.cmp-card .best-note { font-size: 13px; color: var(--ink-500); margin: 10px 0 0; }
+
+.cmp-card .best-note-ag { color: var(--success-600); }
+
+.cmp-card .row-best { background: var(--success-100); }
+
+.cmp-card .row-best td { font-weight: 600; color: var(--ink-900); }
+
+.cmp-card .chip-best {
+  margin-left: 8px;
+  background: var(--success-600);
+  color: #05202e;
+  border: none;
+  font-size: 10.5px;
+  padding: 2px 8px;
+}
+
+.cmp-card .data-table-sm td,
+.cmp-card .data-table-sm th { font-size: 12px; padding: 6px 10px; }

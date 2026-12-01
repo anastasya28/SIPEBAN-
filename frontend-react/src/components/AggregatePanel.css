@@ -1,0 +1,33 @@
+.agg-panel .status-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 110px;
+  border-radius: 999px;
+  padding: 4px 10px;
+  font-size: 11.5px;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+}
+
+.agg-panel .hari-raya {
+  background: rgba(249, 115, 22, 0.14);
+  color: #fbbf24;
+}
+
+.agg-panel .hari-libur {
+  background: rgba(168, 85, 247, 0.14);
+  color: #d8b4fe;
+}
+
+.agg-panel .hari-kerja {
+  background: rgba(56, 189, 248, 0.12);
+  color: #7dd3fc;
+}
+
+.agg-panel .holiday-name {
+  display: block;
+  margin-top: 3px;
+  color: var(--ink-500);
+  font-size: 11px;
+}
